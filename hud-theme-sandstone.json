@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "themes": [
+    {
+      "id": "sandstone",
+      "name": "Sandstone",
+      "light": {
+        "route": "#23624C",
+        "contour": "#57685F",
+        "history": "#537D67",
+        "waypoint": "#8B570E"
+      },
+      "dark": {
+        "route": "#FFCB82",
+        "contour": "#A2B49E",
+        "history": "#AFC08B",
+        "waypoint": "#9FE9DA"
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "blue-hour",
+      "name": "Blue Hour",
+      "author": "HUD Cycling",
+      "path": "hud-theme-blue-hour.json",
+      "sha256": "d46b128efca6f4d289570ee00f72ead831a723e32c1bc24ce99ae0629b067be2"
+    },
+    {
+      "id": "sandstone",
+      "name": "Sandstone",
+      "author": "HUD Cycling",
+      "path": "hud-theme-sandstone.json",
+      "sha256": "a51bb0fd7a99faae78ffb86fdc17d65ca3fd56db288e52d6b80b9809af5acd7f"
+    }
+  ]
+}

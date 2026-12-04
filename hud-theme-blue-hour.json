@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "themes": [
+    {
+      "id": "blue-hour",
+      "name": "Blue Hour",
+      "light": {
+        "route": "#135564",
+        "contour": "#718492",
+        "history": "#536A89",
+        "waypoint": "#924A2A"
+      },
+      "dark": {
+        "route": "#83DFEE",
+        "contour": "#92B8CE",
+        "history": "#ADAAFF",
+        "waypoint": "#F5AFDD"
+      }
+    }
+  ]
+}
